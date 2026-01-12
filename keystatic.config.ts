@@ -4,15 +4,16 @@ import { posts } from 'src/cms/collections';
 
 export default config({
   storage: {
-    kind: 'local',
+    kind: 'github',
+    repo: 'ldevesa/demo-keystatic-001',
   },
 
-    ui: {
+  ui: {
     brand: { name: 'Astrokeys' },
     navigation: {
-      'Content': ['home',  'posts',  ],
-      'Components': [ 'navbar', 'footer'],
-      'Site Settings': [ 'branding', 'seo' ],
+      'Content': ['home', 'posts',],
+      'Components': ['navbar', 'footer'],
+      'Site Settings': ['branding', 'seo'],
     },
   },
 
