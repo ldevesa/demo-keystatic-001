@@ -1,0 +1,15 @@
+{
+  "seo": {
+    "title": "Astrokeys",
+    "description": "Astro + Keystatic CMS Starter Template",
+    "keywords": "astro, tailwindcss, keystatic"
+  },
+  "opengraph": {
+    "Title": "Astrokeys",
+    "Description": "Astro + Keystatic CMS Starter Template"
+  },
+  "twitter": {
+    "Title": "Astrokeys",
+    "Description": "Astro + Keystatic CMS Starter Template"
+  }
+}
